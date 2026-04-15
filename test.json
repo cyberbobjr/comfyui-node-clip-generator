@@ -1,0 +1,74 @@
+[
+    {
+        "number": 1,
+        "name": "Intro",
+        "duration": 8.0,
+        "keyframe_a": "woman from image 1, weight balanced 50/50, arms hanging straight at sides, elbows locked, hands relaxed with fingers curled, torso squared, head facing camera, mouth closed",
+        "keyframe_b": "woman from image 1, weight balanced 50/50, arms raised to shoulder height, elbows bent 45°, hands palms facing forward, torso squared, head facing camera, mouth closed",
+        "camera": "full body"
+    },
+    {
+        "number": 2,
+        "name": "Verse 1",
+        "duration": 16.0,
+        "keyframe_a": "woman from image 1, weight on left hip, right arm hanging, left arm slightly bent, torso angled 15° right, head tilted 10° left, mouth parted for vowel",
+        "keyframe_b": "woman from image 1, weight on right hip, right arm hanging, left arm slightly bent, torso angled 15° left, head tilted 10° right, mouth shaped for consonant",
+        "camera": "full body"
+    },
+    {
+        "number": 3,
+        "name": "Chorus 1",
+        "duration": 12.0,
+        "keyframe_a": "woman from image 1, shoulders raised, head tilted back 20°, eyes looking upward, mouth wide open singing, hands visible near chest level",
+        "keyframe_b": "woman from image 1, shoulders raised, head tilted back 30°, eyes looking upward, mouth wide for a belted note, hands extending outward",
+        "camera": "medium shot"
+    },
+    {
+        "number": 4,
+        "name": "Verse 2",
+        "duration": 16.0,
+        "keyframe_a": "woman from image 1, weight on left hip, torso angled 20° left, head turned 30° left, eyes downcast, mouth closed, right shoulder dropped",
+        "keyframe_b": "woman from image 1, weight on right hip, torso angled 20° right, head turned 30° right, eyes downcast, mouth closed, left shoulder dropped",
+        "camera": "full body"
+    },
+    {
+        "number": 5,
+        "name": "Chorus 2",
+        "duration": 12.0,
+        "keyframe_a": "woman from image 1, shoulders high, head tilted back 30°, eyes wide, mouth wide for a belted note, arms spread wide to sides",
+        "keyframe_b": "woman from image 1, shoulders high, head tilted back 40°, eyes wide, mouth wide for a belted note, arms fully extended horizontally",
+        "camera": "medium shot"
+    },
+    {
+        "number": 6,
+        "name": "Bridge",
+        "duration": 8.0,
+        "keyframe_a": "woman from image 1, shoulders hunched, head lowered 20°, eyes looking down, mouth slightly parted, hands pressed against center chest",
+        "keyframe_b": "woman from image 1, shoulders hunched, head lowered 30°, eyes looking down, mouth shaped for soft vowel, fingers splayed on chest",
+        "camera": "bust shot"
+    },
+    {
+        "number": 7,
+        "name": "Outro 1",
+        "duration": 6.0,
+        "keyframe_a": "woman from image 1, arms at waist height, torso slightly forward, head tilted down 15°, eyes looking at floor, mouth closed",
+        "keyframe_b": "woman from image 1, arms at sides, torso upright, head bowed 30°, eyes looking at floor, mouth closed",
+        "camera": "medium shot"
+    },
+    {
+        "number": 8,
+        "name": "Outro 2",
+        "duration": 6.0,
+        "keyframe_a": "woman from image 1, shoulders level, head tilted down 10°, eyes half-closed, mouth barely open, chin tucked",
+        "keyframe_b": "woman from image 1, shoulders level, head tilted down 20°, eyes half-closed, mouth barely open, chin tucked further",
+        "camera": "bust shot"
+    },
+    {
+        "number": 9,
+        "name": "Outro 3",
+        "duration": 4.0,
+        "keyframe_a": "woman from image 1, head tilted down 30°, eyes nearly closed, mouth barely open, eyebrows subtly raised",
+        "keyframe_b": "woman from image 1, head tilted down 40°, eyes shut, mouth barely open, breath visible in chest rise",
+        "camera": "close-up"
+    }
+]
