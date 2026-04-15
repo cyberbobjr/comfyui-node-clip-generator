@@ -1,13 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Read(//f/ComfyUI_windows_portable/ComfyUI/custom_nodes/**)",
-      "Bash(python -c \"import Gemma4PromptLD; print\\('OK'\\); print\\(list\\(Gemma4PromptLD.NODE_CLASS_MAPPINGS.keys\\(\\)\\)\\)\")",
-      "Bash(python -c \"import Gemma4PromptLD; print\\('OK'\\); print\\('WEB_DIRECTORY:', Gemma4PromptLD.WEB_DIRECTORY\\); print\\('Nodes:', list\\(Gemma4PromptLD.NODE_CLASS_MAPPINGS.keys\\(\\)\\)\\)\")",
-      "WebFetch(domain:docs.comfy.org)",
-      "Bash(python -c \"import Gemma4PromptLD; print\\('OK —', list\\(Gemma4PromptLD.NODE_CLASS_MAPPINGS.keys\\(\\)\\)\\)\")",
-      "Bash(python -c ' *)",
-      "Bash(python -c \"import Gemma4PromptLD; print\\('OK'\\)\")"
+      "*"
     ]
   }
 }
